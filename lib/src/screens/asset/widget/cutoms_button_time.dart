@@ -1,0 +1,189 @@
+import 'package:flutter/material.dart';
+import 'package:msvn/main.dart';
+class CustomButtonTime extends StatefulWidget {
+  CustomButtonTime({
+    super.key,
+  });
+
+  @override
+  State<CustomButtonTime> createState() => _CustomButtonTimeState();
+}
+
+class _CustomButtonTimeState extends State<CustomButtonTime> {
+  int index = 1;
+  @override
+  Widget build(BuildContext context) {
+    return SizedBox(
+      height: 30,
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.end,
+        children: [
+          InkWell(
+            onTap: () {
+              setState(() {
+                index = 0;
+              });
+            },
+            child: Container(
+              width: 50,
+              child: Center(
+                  child: Text(
+                "1D",
+                style: GlobalStyles.boldStyle.copyWith(color: Colors.white),
+              )),
+              decoration: BoxDecoration(
+                color: index == 0
+                    ? Color.fromRGBO(255, 208, 0, 0.333)
+                    : Color.fromRGBO(43, 46, 55, 0.51),
+                borderRadius: index == 0
+                    ? BorderRadius.circular(4)
+                    : BorderRadius.only(
+                        topLeft: Radius.circular(4),
+                        bottomLeft: Radius.circular(4)),
+              ),
+            ),
+          ),
+          if (index != 1 && index != 0) ...[
+            Container(
+                margin: EdgeInsets.fromLTRB(0, 5, 0, 5),
+                width: 1,
+                color: ColorConstants.grey6MBKED),
+          ],
+          InkWell(
+            onTap: () {
+              setState(() {
+                index = 1;
+              });
+            },
+            child: Container(
+              width: 50,
+              child: Center(
+                  child: Text(
+                "1M",
+                style: GlobalStyles.boldStyle.copyWith(color: Colors.white),
+              )),
+              decoration: BoxDecoration(
+                color: index == 1
+                    ? Color.fromRGBO(255, 208, 0, 0.333)
+                    : Color.fromRGBO(43, 46, 55, 0.51),
+                borderRadius: index == 1 ? BorderRadius.circular(4) : null,
+              ),
+            ),
+          ),
+          if (index != 1 && index != 2) ...[
+            Container(
+                margin: EdgeInsets.fromLTRB(0, 5, 0, 5),
+                width: 1,
+                color: ColorConstants.grey6MBKED),
+          ],
+          InkWell(
+            onTap: () {
+              setState(() {
+                index = 2;
+              });
+            },
+            child: Container(
+              width: 50,
+              child: Center(
+                  child: Text(
+                "3M",
+                style: GlobalStyles.boldStyle.copyWith(color: Colors.white),
+              )),
+              decoration: BoxDecoration(
+                color: index == 2
+                    ? Color.fromRGBO(255, 208, 0, 0.333)
+                    : Color.fromRGBO(43, 46, 55, 0.51),
+                borderRadius: index == 2 ? BorderRadius.circular(4) : null,
+              ),
+            ),
+          ),
+          if (index != 2 && index != 3) ...[
+            Container(
+                margin: EdgeInsets.fromLTRB(0, 5, 0, 5),
+                width: 1,
+                color: ColorConstants.grey6MBKED),
+          ],
+          InkWell(
+            onTap: () {
+              setState(() {
+                index = 3;
+              });
+            },
+            child: Container(
+              width: 50,
+              child: Center(
+                  child: Text(
+                "6M",
+                style: GlobalStyles.boldStyle.copyWith(color: Colors.white),
+              )),
+              decoration: BoxDecoration(
+                color: index == 3
+                    ? Color.fromRGBO(255, 208, 0, 0.333)
+                    : Color.fromRGBO(43, 46, 55, 0.51),
+                borderRadius: index == 3 ? BorderRadius.circular(4) : null,
+              ),
+            ),
+          ),
+          if (index != 3 && index != 4) ...[
+            Container(
+                margin: EdgeInsets.fromLTRB(0, 5, 0, 5),
+                width: 1,
+                color: ColorConstants.grey6MBKED),
+          ],
+          InkWell(
+            onTap: () {
+              setState(() {
+                index = 4;
+              });
+            },
+            child: Container(
+              width: 50,
+              child: Center(
+                  child: Text(
+                "1Y",
+                style: GlobalStyles.boldStyle.copyWith(color: Colors.white),
+              )),
+              decoration: BoxDecoration(
+                color: index == 4
+                    ? Color.fromRGBO(255, 208, 0, 0.333)
+                    : Color.fromRGBO(43, 46, 55, 0.51),
+                borderRadius: index == 4 ? BorderRadius.circular(4) : null,
+              ),
+            ),
+          ),
+          if (index != 4 && index != 5) ...[
+            Container(
+                margin: EdgeInsets.fromLTRB(0, 5, 0, 5),
+                width: 1,
+                color: ColorConstants.grey6MBKED),
+          ],
+          InkWell(
+            onTap: () {
+              setState(() {
+                index = 5;
+              });
+            },
+            child: Container(
+              width: 50,
+              child: Center(
+                  child: Text(
+                "3Y",
+                style: GlobalStyles.boldStyle.copyWith(color: Colors.white),
+              )),
+              decoration: BoxDecoration(
+                color: index == 5
+                    ? Color.fromRGBO(255, 208, 0, 0.333)
+                    : Color.fromRGBO(43, 46, 55, 0.51),
+                borderRadius: index == 4
+                    ? BorderRadius.circular(4)
+                    : BorderRadius.only(
+                        topRight: Radius.circular(4),
+                        bottomRight: Radius.circular(4)),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}

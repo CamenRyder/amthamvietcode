@@ -1,0 +1,1 @@
+enum StockOrderType { BUY, SELL, REPAIR,REPAIRBUY,REPAIRSELL}

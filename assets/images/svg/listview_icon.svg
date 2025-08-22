@@ -1,0 +1,6 @@
+<svg width="22" height="17" viewBox="0 0 22 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21 1V16H1L1 1L21 1Z" stroke="#FECF00" stroke-linejoin="round"/>
+<line x1="21" y1="5.5" x2="1" y2="5.5" stroke="#FECF00" stroke-linejoin="round"/>
+<line x1="21" y1="10.5" x2="1" y2="10.5" stroke="#FECF00" stroke-linejoin="round"/>
+<path d="M11 16L11 1" stroke="#FECF00" stroke-linejoin="round"/>
+</svg>
